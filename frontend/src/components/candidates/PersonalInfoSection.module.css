@@ -1,0 +1,67 @@
+.fieldset {
+  border: 1px solid #cfd8dc;
+  border-radius: 8px;
+  padding: 1.25rem 1rem;
+  margin: 0;
+  background-color: #fafafa;
+}
+
+.legend {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #37474f;
+  padding: 0 0.5rem;
+}
+
+.fieldGroup {
+  margin-bottom: 1rem;
+}
+
+.label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 500;
+  color: #37474f;
+}
+
+.input,
+.textarea {
+  display: block;
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #b0bec5;
+  border-radius: 4px;
+  color: #212121;
+  background-color: #fff;
+}
+
+.input:focus-visible,
+.textarea:focus-visible {
+  outline: 2px solid #1976d2;
+  outline-offset: 1px;
+  border-color: #1976d2;
+}
+
+.inputError {
+  border-color: #d32f2f;
+}
+
+.textarea {
+  min-height: 5rem;
+  resize: vertical;
+}
+
+.error {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: 0.25rem;
+  color: #d32f2f;
+  font-size: 0.875rem;
+}
+
+.errorIcon::before {
+  content: '\26A0';
+  margin-right: 0.25rem;
+}

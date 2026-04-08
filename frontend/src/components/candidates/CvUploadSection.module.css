@@ -1,0 +1,89 @@
+.fieldset {
+  border: 1px solid #cfd8dc;
+  border-radius: 8px;
+  padding: 1.25rem 1rem;
+  margin: 0;
+  background-color: #fafafa;
+}
+
+.legend {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #37474f;
+  padding: 0 0.5rem;
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.selectButton {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #1976d2;
+  background-color: transparent;
+  border: 1px solid #1976d2;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.selectButton:hover {
+  background-color: #e3f2fd;
+}
+
+.selectButton:focus-visible {
+  outline: 2px solid #1976d2;
+  outline-offset: 2px;
+}
+
+.hint {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: #546e7a;
+}
+
+.fileInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.fileName {
+  font-size: 0.9rem;
+  color: #37474f;
+}
+
+.removeButton {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.85rem;
+  color: #d32f2f;
+  background-color: transparent;
+  border: 1px solid #d32f2f;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.removeButton:hover {
+  background-color: #ffebee;
+}
+
+.removeButton:focus-visible {
+  outline: 2px solid #d32f2f;
+  outline-offset: 2px;
+}
+
+.error {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: 0.5rem;
+  color: #d32f2f;
+  font-size: 0.875rem;
+}
+
+.errorIcon::before {
+  content: '\26A0';
+  margin-right: 0.25rem;
+}

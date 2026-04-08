@@ -1,0 +1,23 @@
+.page {
+  padding: 1.5rem 1rem;
+}
+
+.title {
+  margin: 0 0 1.5rem;
+  font-size: 1.5rem;
+  color: #212121;
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding: 2rem 2.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .page {
+    padding: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+}

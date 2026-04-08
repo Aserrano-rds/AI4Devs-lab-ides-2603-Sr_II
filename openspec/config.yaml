@@ -1,0 +1,46 @@
+schema: spec-driven
+
+context: |
+  ## Project: LTI — Talent Tracking System
+  Full-stack TypeScript application for tracking candidates through hiring pipelines.
+
+  ## Tech Stack
+  - Backend: Express.js (v4) + TypeScript (strict) on port 3010
+  - ORM: Prisma (v5) with PostgreSQL (Docker, port 5432)
+  - Frontend: React 18 + TypeScript (strict) via Create React App on port 3000
+  - Testing: Jest + Supertest (backend), Jest + React Testing Library (frontend)
+  - Code style: Prettier (single quotes, trailing commas all) + ESLint
+
+  ## Conventions
+  - Conventional commits preferred
+  - Backend layers: routes → controllers → services → Prisma queries
+  - Frontend: functional components with hooks, co-located styles
+  - API shape: { data } for success, { error } for errors
+
+  ## Specialist Agents Available
+  When generating tasks, tag each task with the appropriate specialist agent:
+  - **wire** — Backend: Express modules, controllers, services, DTOs, tests
+  - **veil** — Frontend: React components, services, routing, forms, specs
+  - **bunker** — Database: PostgreSQL migrations, Prisma schema, indexes, types
+  - **database-developer** — Project-specific DBA: Prisma schema design, migrations, seeding, indexing, data integrity, performance
+  - **cipher** — Routing: bridges specs to codebase module paths and conventions
+  - **breach** — QA verification (read-only): tests, linters, type-checks
+  - **signal** — Routes findings to backlog or PR description
+  - **witness** — Design verification (read-only)
+
+  ## Documentation
+  Use context7 MCP (resolve-library-id → query-docs) for any library/framework
+  documentation lookup (React, Express, Prisma, TypeScript, etc.) before implementing.
+
+rules:
+  proposal:
+    - Keep proposals under 500 words
+    - Always include a "Non-goals" section
+    - Reference which specialist agents will be involved
+  tasks:
+    - Break tasks into chunks of max 2 hours
+    - Tag each task with the specialist agent responsible (wire, veil, bunker, etc.)
+    - Include verification tasks using breach agent at the end
+  delta-spec:
+    - Reference the Prisma schema for any data model changes
+    - Include migration steps when database changes are needed
